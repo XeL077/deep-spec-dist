@@ -3,14 +3,14 @@
 Готовое расширение **Deep Spec** для Cursor и VS Code.  
 В этом репозитории только установочный пакет (`.vsix`), **без исходного кода**.
 
-**Текущий пакет:** [`deep-spec-0.0.8.vsix`](./deep-spec-0.0.8.vsix)
+**Текущий пакет:** [`deep-spec-0.0.9.vsix`](./deep-spec-0.0.9.vsix)
 
 ---
 
 ## 1. Скачать пакет
 
 1. Откройте этот репозиторий на GitHub.
-2. Нажмите на файл [`deep-spec-0.0.8.vsix`](./deep-spec-0.0.8.vsix).
+2. Нажмите на файл [`deep-spec-0.0.9.vsix`](./deep-spec-0.0.9.vsix).
 3. Нажмите **Download** (или «Скачать сырой файл» / raw), чтобы сохранить `.vsix` на диск.
 
 Запомните путь к файлу — он понадобится при установке.
@@ -24,7 +24,7 @@
 1. Откройте **Cursor**.
 2. Нажмите `Ctrl+Shift+P` (на macOS — `Cmd+Shift+P`).
 3. Введите: `Extensions: Install from VSIX...` и выберите эту команду.
-4. Укажите скачанный файл `deep-spec-0.0.8.vsix`.
+4. Укажите скачанный файл `deep-spec-0.0.9.vsix`.
 5. Дождитесь сообщения об установке.
 6. Если Cursor предложит — нажмите **Reload Window** / «Перезагрузить окно».
 
@@ -33,7 +33,7 @@
 Откройте терминал в папке, куда скачан `.vsix`, и выполните:
 
 ```bash
-cursor --install-extension deep-spec-0.0.8.vsix
+cursor --install-extension deep-spec-0.0.9.vsix
 ```
 
 Если команда `cursor` не находится, используйте установку через интерфейс выше.
@@ -55,7 +55,7 @@ cursor --install-extension deep-spec-0.0.8.vsix
 1. Откройте **Visual Studio Code**.
 2. Нажмите `Ctrl+Shift+P` (на macOS — `Cmd+Shift+P`).
 3. Введите: `Extensions: Install from VSIX...` и выберите эту команду.
-4. Укажите скачанный файл `deep-spec-0.0.8.vsix`.
+4. Укажите скачанный файл `deep-spec-0.0.9.vsix`.
 5. Дождитесь сообщения об установке.
 6. Если VS Code предложит — нажмите **Reload Window** / «Перезагрузить окно».
 
@@ -64,7 +64,7 @@ cursor --install-extension deep-spec-0.0.8.vsix
 Откройте терминал в папке, куда скачан `.vsix`, и выполните:
 
 ```bash
-code --install-extension deep-spec-0.0.8.vsix
+code --install-extension deep-spec-0.0.9.vsix
 ```
 
 Если команда `code` не находится:
@@ -106,6 +106,10 @@ code --install-extension deep-spec-0.0.8.vsix
 ## Что это
 
 Deep Spec — расширение для работы со спецификацией рядом с кодом: проверка документов, контекст для агента, сборка и сверка с критериями приёмки.
+
+### 0.0.9
+
+- Мастер хода импорта: этапы и «Далее» для docs / из кода / C4; состояние при падении в `.deepspec/check/`
 
 ### 0.0.8
 
